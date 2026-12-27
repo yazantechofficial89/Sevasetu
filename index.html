@@ -227,6 +227,16 @@ section{padding:70px 60px}
 .faq-footer{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .faq-footer a{color:var(--accent);text-decoration:none;font-weight:600;font-size:14px}
 .faq-footer a:hover{text-decoration:underline}
+/* CREATOR / PORTFOLIO SPOTLIGHT */
+.creator-card{max-width:880px;background:linear-gradient(135deg,rgba(255,123,0,.12),rgba(255,255,255,.05));border:1px solid rgba(255,123,0,.35);border-radius:18px;padding:34px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.creator-avatar{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,#ff7b00,#ff5500);display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;flex-shrink:0;box-shadow:0 8px 24px rgba(255,123,0,.35)}
+.creator-info{flex:1;min-width:240px}
+.creator-info .creator-badge{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px}
+.creator-info h3{font-size:24px;margin-bottom:8px;color:#fff}
+.creator-info p{color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:18px}
+.creator-actions{display:flex;flex-wrap:wrap;gap:12px}
+.creator-actions .btn{margin:0;padding:10px 22px;font-size:14px}
+
 
 
 /* FOOTER */
@@ -444,6 +454,23 @@ section{padding:70px 60px}
     <a href="legal-links/about.html">About Us</a>
     <span style="color:var(--line)">|</span>
     <a href="legal-links/contact.html">Contact Support</a>
+  </div>
+</section>
+
+<section id="creator" class="fade-in" aria-labelledby="creator-heading">
+  <h2 class="section-title" id="creator-heading">Meet the Creator</h2>
+  <p class="section-sub">The developer and architect behind SevaSetu.</p>
+  <div class="creator-card">
+    <div class="creator-avatar" aria-hidden="true">YG</div>
+    <div class="creator-info">
+      <span class="creator-badge">Creator &amp; Lead Developer</span>
+      <h3>Yazan Gupta</h3>
+      <p>Full-stack web developer and B.Tech CSE (Data Science) student at Echelon Institute of Technology, Faridabad. Yazan designed and built SevaSetu to connect donors directly with verified orphanages and old-age homes across India using modern web technologies and AI SevaMitra.</p>
+      <div class="creator-actions">
+        <a href="https://www.yazangupta.online/" target="_blank" rel="noopener noreferrer" class="btn primary"><i class="fa-solid fa-globe" aria-hidden="true"></i> Visit Portfolio (yazangupta.online)</a>
+        <a href="https://github.com/yazantechofficial89/Sevasetu" target="_blank" rel="noopener noreferrer" class="btn secondary"><i class="fa-brands fa-github" aria-hidden="true"></i> View Source on GitHub</a>
+      </div>
+    </div>
   </div>
 </section>
 
