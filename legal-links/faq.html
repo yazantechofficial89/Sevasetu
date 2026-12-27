@@ -4,16 +4,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Frequently Asked Questions about SevaSetu — how to donate to verified orphanages and old-age homes in India, verification process, Razorpay payment security, downloadable receipts, and AI SevaMitra.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Yazan Gupta">
+<link rel="author" href="https://www.yazangupta.online/">
+<link rel="canonical" href="https://sevasetu.sbs/legal-links/faq.html">
+<meta property="og:title" content="SevaSetu FAQ | Donations, Verification, Receipts &amp; Support">
+<meta property="og:description" content="Find clear answers to common questions about donating, registering a care home, payment security, receipts, and AI SevaMitra on SevaSetu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sevasetu.sbs/legal-links/faq.html">
+<meta property="og:image" content="https://sevasetu.sbs/snew_logo-removebg-preview.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
 
-<title>SevaSetu | FAQ</title>
+<title>SevaSetu | Frequently Asked Questions (FAQ)</title>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is SevaSetu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SevaSetu is an open digital bridge connecting donors directly with verified orphanages and old-age homes across India. Care homes post their real-time needs—such as food rations, medicines, clothes, and education supplies—and donors contribute directly with transparent tracking and zero middlemen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I create an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visit the Choose Role page via Get Started, pick Donor, Orphanage, or Old Age Home, and complete registration with your name, email, city, and password—or sign in quickly using Google Sign-In or Mobile OTP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does SevaSetu verify orphanages and old-age homes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every newly registered care home enters a pending review queue and must be approved by a SevaSetu Administrator before appearing publicly. Admins check facility details, address, manager credentials, and contact info."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I donate to a verified care home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sign in to your Donor Dashboard, browse verified orphanages and old-age homes along with their urgent needs, choose the amount or cause you want to support, and complete your donation via Razorpay Checkout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my payment secure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Online donations are processed through Razorpay Checkout with encrypted payment flows and server-side HMAC-SHA256 signature verification before any transaction is recorded as successful."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do donors receive a receipt and history tracking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every successful donation generates an instant downloadable PDF receipt containing a unique receipt ID, donor details, organization name, cause, amount, and date. All past contributions remain accessible in your Donor Dashboard history."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AI SevaMitra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI SevaMitra is SevaSetu’s built-in intelligent assistant powered by Google Gemini. It helps donors and visitors discover verified care homes, explore urgent needs, and get quick answers on donating, registering, or volunteering."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I contact support or report an issue?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can reach SevaSetu through the Contact page, browse guides in the Help Center, chat using the live support widget, or submit a concern on the Report Issue page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who created and developed SevaSetu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SevaSetu was designed, architected, and developed by Yazan Gupta, a full-stack web developer and Computer Science & Data Science student (https://www.yazangupta.online/)."
+      }
+    }
+  ]
+}
+</script>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 <style>
-
-/* GLOBAL */
-
 *{
 margin:0;
 padding:0;
@@ -29,8 +119,6 @@ flex-direction:column;
 background:linear-gradient(120deg,#011232,#0c1c2e);
 background-attachment:fixed;
 }
-
-/* HEADER */
 
 .header{
 position:fixed;
@@ -63,16 +151,12 @@ transition:0.3s;
 color:#ff7b00;
 }
 
-/* PARTICLES */
-
 #particles-js{
 position:fixed;
 width:100%;
 height:100%;
 z-index:-1;
 }
-
-/* CONTAINER */
 
 .container{
 max-width:1000px;
@@ -84,20 +168,24 @@ border:1px solid rgba(255,255,255,0.12);
 backdrop-filter:blur(15px);
 box-shadow:0 15px 40px rgba(0,0,0,0.4);
 flex:1;
+width:92%;
 }
-
-/* TITLE */
 
 h1{
 text-align:center;
-margin-bottom:20px;
+margin-bottom:10px;
 }
 
 h1 span{
 color:#ff7b00;
 }
 
-/* SEARCH */
+.subtitle{
+text-align:center;
+color:#c9d1dc;
+font-size:14px;
+margin-bottom:28px;
+}
 
 .search-box{
 margin-bottom:30px;
@@ -105,7 +193,7 @@ text-align:center;
 }
 
 .search-box input{
-width:60%;
+width:min(520px,100%);
 padding:12px 20px;
 border-radius:25px;
 border:1px solid rgba(255,255,255,0.2);
@@ -120,54 +208,84 @@ border-color:#ff7b00;
 box-shadow:0 0 10px rgba(255,123,0,0.4);
 }
 
-/* FAQ */
-
 .faq-item{
 background:rgba(255,255,255,0.08);
-padding:15px 20px;
-border-radius:10px;
-margin-bottom:15px;
-border:1px solid rgba(255,255,255,0.1);
-cursor:pointer;
-transition:0.3s;
+padding:16px 20px;
+border-radius:12px;
+margin-bottom:14px;
+border:1px solid rgba(255,255,255,0.12);
+transition:0.25s;
 }
 
-.faq-item:hover{
-background:rgba(255,255,255,0.12);
+.faq-item:hover,
+.faq-item[open]{
+background:rgba(255,255,255,0.11);
 border-color:#ff7b00;
-transform:translateY(-2px);
 }
 
-.faq-question{
+.faq-item summary{
+list-style:none;
+cursor:pointer;
 display:flex;
 justify-content:space-between;
 align-items:center;
+gap:16px;
 font-weight:600;
+font-size:15px;
 }
 
-.faq-question i{
+.faq-item summary::-webkit-details-marker{
+display:none;
+}
+
+.faq-item summary i{
 color:#ff7b00;
 transition:0.3s;
+flex-shrink:0;
 }
 
-.faq-item.active .faq-question i{
+.faq-item[open] summary i{
 transform:rotate(180deg);
 }
 
 .faq-answer{
-max-height:0;
-overflow:hidden;
-transition:0.4s;
+margin-top:12px;
+padding-top:12px;
+border-top:1px solid rgba(255,255,255,0.1);
 font-size:14px;
-color:#ddd;
+line-height:1.7;
+color:#dce3ee;
 }
 
-.faq-item.active .faq-answer{
-max-height:200px;
-margin-top:10px;
+.faq-answer a{
+color:#ff7b00;
+text-decoration:underline;
 }
 
-/* FOOTER */
+.quick-links{
+margin-top:32px;
+text-align:center;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:16px;
+}
+
+.quick-links a{
+color:#ff7b00;
+text-decoration:none;
+font-size:14px;
+font-weight:600;
+padding:8px 16px;
+border:1px solid rgba(255,123,0,0.45);
+border-radius:20px;
+transition:0.25s;
+}
+
+.quick-links a:hover{
+background:#ff7b00;
+color:#fff;
+}
 
 .footer{
 margin-top:auto;
@@ -182,12 +300,21 @@ color:#aaa;
 font-size:14px;
 }
 
+.footer a{
+color:#ff7b00;
+text-decoration:underline;
+}
+
+@media(max-width:600px){
+.header{padding:14px 18px;}
+.nav a{margin-left:14px;font-size:14px;}
+.container{padding:28px 20px;margin-top:100px;}
+}
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
 <div class="header">
 <a href="../Homepage.html" style="text-decoration:none;color:#ff7b00;" class="logo-header">
 <i class="fa-solid fa-house-user"></i> SevaSetu
@@ -195,90 +322,89 @@ font-size:14px;
 
 <div class="nav">
 <a href="../Homepage.html">Home</a>
+<a href="about.html">About</a>
 <a href="help.html">Help</a>
 <a href="contact.html">Contact</a>
 </div>
 </div>
 
-<!-- PARTICLES -->
 <div id="particles-js"></div>
 
-<!-- CONTENT -->
-<div class="container">
+<main class="container">
 
 <h1>Frequently Asked <span>Questions</span></h1>
+<p class="subtitle">Clear answers about donations, care home verification, payments, receipts, and AI SevaMitra.</p>
 
-<!-- SEARCH -->
 <div class="search-box">
-<input type="text" id="search" placeholder="Search your question...">
+<input type="text" id="search" placeholder="Search your question..." aria-label="Search frequently asked questions">
 </div>
 
-<!-- FAQ -->
 <div id="faqList">
 
-<div class="faq-item">
-<div class="faq-question">
-How do I create an account?
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-<div class="faq-answer">
-Click on register and fill your details.
-</div>
+<details class="faq-item" open>
+<summary><span>What is SevaSetu?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">SevaSetu is an open digital bridge connecting donors directly with verified orphanages and old-age homes across India. Care homes post their real-time needs—such as food rations, medicines, clothes, and education supplies—and donors contribute directly with transparent tracking and zero middlemen.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>How do I create an account?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">Visit the <a href="../Role.html">Choose Role</a> page via Get Started, pick Donor, Orphanage, or Old Age Home, and complete registration with your name, email, city, and password—or sign in quickly using Google Sign-In or Mobile OTP.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>How does SevaSetu verify orphanages and old-age homes?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">Every newly registered care home enters a pending review queue and must be approved by a SevaSetu Administrator before appearing publicly. Admins check facility details, address, manager credentials, and contact info.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>How can I donate to a verified care home?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">Sign in to your Donor Dashboard, browse verified orphanages and old-age homes along with their urgent needs, choose the amount or cause you want to support, and complete your donation via Razorpay Checkout.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>Is my payment secure?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">Yes. Online donations are processed through Razorpay Checkout with encrypted payment flows and server-side HMAC-SHA256 signature verification before any transaction is recorded as successful.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>Do donors receive a receipt and history tracking?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">Yes. Every successful donation generates an instant downloadable PDF receipt containing a unique receipt ID, donor details, organization name, cause, amount, and date. All past contributions remain accessible in your Donor Dashboard history.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>What is AI SevaMitra?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">AI SevaMitra is SevaSetu’s built-in intelligent assistant powered by Google Gemini. It helps donors and visitors discover verified care homes, explore urgent needs, and get quick answers on donating, registering, or volunteering.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>How can I contact support or report an issue?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">You can reach SevaSetu through the <a href="contact.html">Contact</a> page, browse guides in the <a href="help.html">Help Center</a>, chat using the live support widget, or submit a concern on the <a href="report.html">Report Issue</a> page.</div>
+</details>
+
+<details class="faq-item">
+<summary><span>Who created and developed SevaSetu?</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+<div class="faq-answer">SevaSetu was designed, architected, and developed by <a href="https://www.yazangupta.online/" target="_blank" rel="noopener noreferrer">Yazan Gupta</a>, a full-stack web developer and Computer Science &amp; Data Science student.</div>
+</details>
+
 </div>
 
-<div class="faq-item">
-<div class="faq-question">
-How can I donate?
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-<div class="faq-answer">
-Go to donation page and complete payment.
-</div>
+<div class="quick-links">
+<a href="../Homepage.html">Home</a>
+<a href="../Role.html">Get Started</a>
+<a href="howitworks.html">How It Works</a>
+<a href="about.html">About SevaSetu</a>
+<a href="contact.html">Contact Support</a>
 </div>
 
-<div class="faq-item">
-<div class="faq-question">
-Is my payment secure?
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-<div class="faq-answer">
-Yes, all payments are encrypted and secure.
-</div>
-</div>
+</main>
 
-<div class="faq-item">
-<div class="faq-question">
-How to contact support?
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-<div class="faq-answer">
-Use Help Center or contact support button.
-</div>
-</div>
-
-</div>
-
-</div>
-
-<!-- FOOTER -->
 <div class="footer">
-<p>© 2026 SevaSetu | All Rights Reserved</p>
+<p>© 2026 SevaSetu | All Rights Reserved | Developed by <a href="https://www.yazangupta.online/" target="_blank" rel="noopener noreferrer">Yazan Gupta</a></p>
 </div>
 
-<!-- SCRIPTS -->
 <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-
 <script>
-
-/* FAQ TOGGLE */
-document.querySelectorAll(".faq-item").forEach(item=>{
-item.addEventListener("click",()=>{
-item.classList.toggle("active");
-});
-});
-
-/* SEARCH FUNCTION */
-document.getElementById("search").addEventListener("keyup",function(){
+document.getElementById("search").addEventListener("input",function(){
 let value = this.value.toLowerCase();
 document.querySelectorAll(".faq-item").forEach(item=>{
 let text = item.innerText.toLowerCase();
@@ -286,7 +412,6 @@ item.style.display = text.includes(value) ? "block" : "none";
 });
 });
 
-/* PARTICLES */
 particlesJS("particles-js",{
 particles:{
 number:{value:70},
@@ -296,7 +421,6 @@ move:{speed:2},
 line_linked:{enable:true,color:"#ff7b00",opacity:0.3}
 }
 });
-
 </script>
 
 </body>
